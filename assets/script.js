@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const isOpen = nav.classList.toggle('open');
       toggleBtn.setAttribute('aria-expanded', isOpen);
     });
-  });
+  }
 });
 
 ;(()=>{function init(){const f=document.getElementById('demo-reservation');if(f){const date=f.elements.date,n=new Date();date.min=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0');f.addEventListener('submit',e=>{e.preventDefault();const s=document.getElementById('reserve-status');s.hidden=false;s.textContent='Демо-форма. Бронювання не надіслано.';});}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
