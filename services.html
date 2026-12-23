@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23d7b536%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20font-size%3D%2236%22%20font-family%3D%22Georgia%2Cserif%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23171717%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E"><meta property="og:title" content="Меню — Royal Coffee"><meta property="og:type" content="website"><meta property="og:locale" content="uk_UA"><meta name="theme-color" content="#d7b536"><meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39; https: data: blob:; script-src &#39;self&#39; &#39;unsafe-inline&#39; https:; style-src &#39;self&#39; &#39;unsafe-inline&#39; https:; img-src &#39;self&#39; https: data: blob:; connect-src &#39;self&#39; https:; frame-src https:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;"><meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — Royal Coffee</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/script.js" defer></script>
+  <script src="assets/ui.js"></script>
+</head>
+<body>
+  <header class="sx-header"><div class="sx-bar"><a class="sx-brand" href="index.html">Royal Coffee</a><nav class="sx-nav" aria-label="Навігація"><a href="index.html">Головна</a><a href="about.html">Про заклад</a><a class="active" aria-current="page" href="services.html">Меню</a><a href="contacts.html">Контакти</a><a class="sx-book" href="booking.html">Забронювати столик</a></nav><div class="sx-tools"><button class="sx-burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="sx-mobile"><span></span><span></span><span></span></button></div></div><div class="sx-mobile" id="sx-mobile" hidden><nav aria-label="Мобільна навігація"><a href="index.html">Головна</a><a href="about.html">Про заклад</a><a class="active" aria-current="page" href="services.html">Меню</a><a href="contacts.html">Контакти</a><a class="sx-book" href="booking.html">Забронювати столик</a></nav></div></header>
+
+  <main class="menu-page"><section class="menu-page-head"><span class="menu-kicker">Royal Coffee</span><h1>Меню</h1><p class="menu-intro">Перегляньте фото меню.</p><p class="menu-note">Ціни й асортимент можуть змінюватися. Уточнюйте їх у закладі.</p><div class="menu-view-controls"><button type="button" class="menu-view-toggle" id="menuViewToggle" aria-controls="menuPhotos menuText" aria-expanded="false">Показати текстом</button></div></section><section class="menu-photo-section" id="menuPhotos" style="display:block"><div class="menu-photo-grid"><figure class="menu-photo-card"><a href="images/menu-1.jpg" target="_blank" rel="noopener" aria-label="Відкрити фото меню 1"><img src="images/menu-1.jpg" alt="Фото меню 1" loading="eager"></a></figure><figure class="menu-photo-card"><a href="images/menu-2.jpg" target="_blank" rel="noopener" aria-label="Відкрити фото меню 2"><img src="images/menu-2.jpg" alt="Фото меню 2" loading="eager"></a></figure></div></section><section class="menu-text-section" id="menuText" style="display:none"><h2>Текстова версія меню</h2><p>Текстове меню поки недоступне. Натисніть «Показати фото», щоб переглянути оригінал.</p></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Royal Coffee</p>
+        <p class="footer-address">проспект Лесі Українки, 15Г, Калуш, Івано-Франківська область, 77312</p>
+      </div>
+      <div>
+        <p class="footer-phone"><a href="tel:+380509333440">+380 50 933 3440</a></p>
+        <p class="footer-map"><a href="https://www.google.com/maps/search/?api=1&query=Royal%20Coffee&query_place_id=ChIJwTqBB-OjMEcRfCC3j6Fs1YY" target="_blank" rel="noopener">Відкрити на Google Maps</a></p>
+      </div>
+    </div>
+  </footer>
+<script id="menu-view-toggle-script">(function(){function initMenuToggle(){var btn=document.getElementById('menuViewToggle');var photos=document.getElementById('menuPhotos');var text=document.getElementById('menuText');if(!btn||!photos||!text||btn.getAttribute('data-menu-ready')==='1')return;btn.setAttribute('data-menu-ready','1');btn.addEventListener('click',function(event){event.preventDefault();var showingText=text.style.display!=='none'&&window.getComputedStyle(text).display!=='none';if(showingText){text.style.setProperty('display','none','important');photos.style.setProperty('display','block','important');btn.textContent='Показати текстом';if(location.hash==='#menuText')history.replaceState(null,'',location.pathname+location.search);btn.setAttribute('aria-expanded','false');}else{photos.style.setProperty('display','none','important');text.style.setProperty('display','block','important');btn.textContent='Показати фото';btn.setAttribute('aria-expanded','true');}});}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',initMenuToggle,{once:true});}else{initMenuToggle();}})();</script></body>
+</html>
