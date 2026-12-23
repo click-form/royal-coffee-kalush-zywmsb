@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head><meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39; https: data: blob:; script-src &#39;self&#39; &#39;unsafe-inline&#39; https:; style-src &#39;self&#39; &#39;unsafe-inline&#39; https:; img-src &#39;self&#39; https: data: blob:; connect-src &#39;self&#39; https:; frame-src https:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;"><meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронювання — Royal Coffee</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/script.js" defer></script>
+  <script src="assets/ui.js"></script>
+</head>
+<body>
+  <header class="sx-header"><div class="sx-bar"><a class="sx-brand" href="index.html">Royal Coffee</a><nav class="sx-nav" aria-label="Навігація"><a href="index.html">Головна</a><a href="about.html">Про заклад</a><a href="services.html">Меню</a><a href="contacts.html">Контакти</a><a class="sx-book active" href="booking.html">Забронювати столик</a></nav><div class="sx-tools"><button class="sx-burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="sx-mobile"><span></span><span></span><span></span></button></div></div><div class="sx-mobile" id="sx-mobile" hidden><nav aria-label="Мобільна навігація"><a href="index.html">Головна</a><a href="about.html">Про заклад</a><a href="services.html">Меню</a><a href="contacts.html">Контакти</a><a class="sx-book active" href="booking.html">Забронювати столик</a></nav></div></header>
+
+  <main class="reserve-page"><section class="reserve-intro"><span class="reserve-kicker">Royal Coffee</span><h1>Забронювати столик</h1><p>Вкажіть ім’я, дату, годину та номер телефону.</p></section><section class="reserve-panel"><form id="demo-reservation"><fieldset class="dining-choice"><legend>Коли оберете страви?</legend><label class="kb-call"><input type="checkbox" id="kb-onsite" role="switch"><span>Замовити в закладі</span></label><label class="kb-call"><input type="checkbox" name="callBack" id="kb-call" role="switch"><span>Узгодити страви телефоном</span></label><p id="kb-call-info" hidden>Попросимо заклад зателефонувати вам. Вміст кошика не передаватиметься.</p><p id="kb-onsite-info" hidden>Оберете страви за столиком. Кошик залишиться у вашому браузері.</p></fieldset><aside data-basket aria-label="Кошик"><details open><summary><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h3l3 12h11l3-9H6M14 1v5m-2.5-2.5h5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg> Кошик <span id="kb-count">0</span></summary><div class="kb-body"><p id="kb-empty">Немає розпізнаних страв для вибору. Перегляньте фото меню.</p><ul id="kb-list"></ul><div class="kb-settings"><label>Кількість гостей<input id="kb-guests" name="guests" type="number" required min="1" max="20" step="1" value="2" inputmode="numeric"></label><label>Комплекти столових приборів<input name="cutlery" id="kb-sets" type="number" required min="0" max="99" value="2" inputmode="numeric"></label></div><p id="kb-summary"></p><a class="kb-link" href="services.html#menuText">Змінити в меню →</a><p class="kb-note">Демо-форма. Без підключення до сервера запит до закладу не надсилається.</p></div></details><p id="kb-status" role="status"></p><p id="kb-warning" hidden>Браузер не дозволяє зберегти кошик між сторінками.</p></aside><div class="reserve-grid"><label><span>Ім’я</span><input required type="text" autocomplete="name" name="name"></label><label><span>Дата</span><input required type="date" name="date"></label><label><span>Година</span><input required type="time" step="3600" name="time"></label><label><span>Номер телефону</span><input required type="tel" autocomplete="tel" name="phone"></label></div><button type="submit" class="reserve-submit"><span>Забронювати</span></button><p id="reserve-status" role="status" hidden></p></form></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Royal Coffee</p>
+        <p class="footer-address">проспект Лесі Українки, 15Г, Калуш, Івано-Франківська область, 77312</p>
+      </div>
+      <div>
+        <p class="footer-phone"><a href="tel:+380509333440">+380 50 933 3440</a></p>
+        <p class="footer-map"><a href="https://www.google.com/maps/search/?api=1&query=Royal%20Coffee&query_place_id=ChIJwTqBB-OjMEcRfCC3j6Fs1YY" target="_blank" rel="noopener">Відкрити на Google Maps</a></p>
+      </div>
+    </div>
+  </footer>
+<script id="kb-data" type="application/json">[]</script><script src="assets/booking.js" defer></script></body>
+</html>
